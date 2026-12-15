@@ -27,3 +27,4 @@ Enter a number: 4
 EVEN
  ```
 ## Result
+Hence written a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
